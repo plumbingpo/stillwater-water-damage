@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://restorationstillwater.com/sitemap.xml
